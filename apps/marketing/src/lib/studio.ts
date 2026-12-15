@@ -27,7 +27,7 @@ export type Game = {
   url: string;
   /** Its App Store page, once it's there: Play shows Apple's Download badge, which is licensed only for an app on the store. */
   appStoreUrl?: string;
-  /** Its site's address as shown: "biggerfish.app". */
+  /** Its site's address, which a test checks against `url`: "biggerfish.app". */
   domain: string;
   /** Its trailer, on its own site; a game without one there has no Watch link. */
   trailerUrl?: string;
@@ -79,8 +79,9 @@ export const games: Game[] = [
     tagline: 'One swing. Two greens.',
     pitch: ['Every swing plays two greens at once.', 'Find the one putt that drops both.'],
     facts: ['9 courses', '81 holes', 'iPhone and iPad'],
-    // In TestFlight beta, with no public link yet. Switch this at launch.
-    status: 'In beta',
+    // Out on the App Store since December 1, 2026.
+    status: 'Live on the App Store',
+    appStoreUrl: 'https://apps.apple.com/app/double-putt-mini-golf/id6823401929',
     icon: '/games/double-putt/icon.png',
     keyArt: '/games/double-putt/key-art.png',
     video: {
@@ -99,8 +100,9 @@ export const games: Game[] = [
     tagline: ghostThread.tagline,
     pitch: ['Hold to steer up. Let go to steer down.', 'Find the straightest line through every corner.'],
     facts: [`${circuits.length} circuits`, `${circuits.length * 4} medals`, 'iPhone and iPad'],
-    // In TestFlight beta, with a public link. Switch this at launch.
-    status: 'In beta',
+    // Out on the App Store since November 6, 2026; its page's badge uses the same link (ghost-thread.ts).
+    status: 'Live on the App Store',
+    appStoreUrl: ghostThread.appStoreUrl,
     icon: '/games/ghost-thread/icon.png',
     // Its page's share image (app/(studio)/ghost-thread/opengraph-image.tsx), saved as a picture.
     keyArt: '/games/ghost-thread/key-art.png',
