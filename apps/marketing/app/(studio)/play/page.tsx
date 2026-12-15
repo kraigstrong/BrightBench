@@ -80,8 +80,8 @@ export default function PlayPage() {
               {game.appStoreUrl ? (
                 <AppStoreBadgeLink href={game.appStoreUrl} label={`Download ${game.name} on the App Store`} />
               ) : null}
-              <a className={styles.visit} href={game.url}>
-                Visit {game.domain}
+              <a aria-describedby={`${game.slug}-title`} className={styles.visit} href={game.url}>
+                Visit the site
               </a>
               {game.trailerUrl ? (
                 <a className={styles.trailer} href={game.trailerUrl}>

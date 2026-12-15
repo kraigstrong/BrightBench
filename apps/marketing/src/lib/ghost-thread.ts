@@ -19,6 +19,8 @@ export const ghostThread = {
   /** The one in-app purchase (non-consumable, Family Sharing on): every circuit, and every circuit added later. */
   unlock: { name: 'All Circuits', price: '$1.99' },
   contactEmail: 'support@brightbench.app',
+  /** Its App Store listing: on the store since November 6, 2026. */
+  appStoreUrl: 'https://apps.apple.com/app/ghost-thread/id6822499299',
   /**
    * The hero's gameplay loop, 60 fps and silent: your ghost and the gold rival into Swirl's hairpin, drawn by the game a
    * frame at a time (its `scripts/store-capture.sh --footage ghosts`), so it never stutters.
@@ -40,13 +42,10 @@ export const ghostThread = {
 /** The public TestFlight group's link, for players who find the page before the App Store does. */
 const testFlightUrl = 'https://testflight.apple.com/join/dt7sHRvR';
 
-/** The App Store link, once it's there: Apple's badge takes over from the beta. */
-const appStoreUrl = '';
-
 export type GhostThreadCta = { href: string; kind: 'download' } | { href: string; kind: 'beta' };
 
 /** Apple's Download badge is licensed only for an app on the App Store; until then the page invites players to the beta. */
-export function ghostThreadCta(links: { appStoreUrl: string; testFlightUrl: string } = { appStoreUrl, testFlightUrl }): GhostThreadCta {
+export function ghostThreadCta(links: { appStoreUrl: string; testFlightUrl: string } = { appStoreUrl: ghostThread.appStoreUrl, testFlightUrl }): GhostThreadCta {
   return links.appStoreUrl ? { href: links.appStoreUrl, kind: 'download' } : { href: links.testFlightUrl, kind: 'beta' };
 }
 

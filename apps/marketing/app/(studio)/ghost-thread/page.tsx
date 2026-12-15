@@ -74,6 +74,7 @@ function structuredData() {
     gamePlatform: ['iPhone', 'iPad'],
     genre: ['Racing'],
     image: `${origin}/games/ghost-thread/icon.png`,
+    installUrl: ghostThread.appStoreUrl,
     name: ghostThread.name,
     numberOfPlayers: { '@type': 'QuantitativeValue', value: 1 },
     operatingSystem: 'iOS 17 or later, iPadOS 17 or later',

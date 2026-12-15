@@ -48,8 +48,8 @@ export const totalHoles = game.courseCount * game.holesPerCourse;
 /** The public TestFlight group's link, for players who find the site. Empty, the site says it's coming soon. */
 const testFlightUrl = '';
 
-/** The App Store link, once it's there: Apple's badge takes over from the beta. */
-const appStoreUrl = '';
+/** Its App Store listing: on the store since December 1, 2026, so Apple's badge has taken over from the beta. */
+const appStoreUrl = 'https://apps.apple.com/app/double-putt-mini-golf/id6823401929';
 
 export type StoreCta =
   | { href: string; kind: 'download'; label: string }
